@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
